@@ -67,6 +67,17 @@ before the next.
 
 The public API will stabilise once those land; until then, treat it as unstable.
 
+## Install
+
+Not yet published on crates.io. Depend on it from Git:
+
+```toml
+[dependencies]
+bkcrack = { git = "https://github.com/zachshallbetter/bkcrack-rs" }
+```
+
+The library crate is named `bkcrack`; the minimum supported Rust version is 1.80.
+
 ## Usage
 
 Recover the internal keys from ciphertext and known plaintext, then decrypt:
